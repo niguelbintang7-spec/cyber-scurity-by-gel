@@ -1,0 +1,32 @@
+CARA JALANKAN 
+CMD
+cd "C:\Users\WINDOWS 10\Documents\Proyek Bawaan"
+git init
+git branch -M main
+git add cyber_scurity_by_gel.py README.md
+git commit -m "CYBER SCURITY BY GEL v2.0.0"
+git remote add origin LINK GITHUB SAYA
+git push -u origin main
+
+termux
+
+pkg update && pkg upgrade -y
+pkg install python -y
+python3 --version
+
+pkg install git -y
+git clone https://github.com/USERNAME/cyber-scurity-by-gel.git
+cd cyber-scurity-by-gel
+cd ~
+python3 cyber_scurity_by_gel.py --help
+
+LINUX NYUSUL
+
+
+CARA JALANKAN TOOLS
+
+# Passive only (tanpa probe aktif)
+python3 cyber_scurity_by_gel.py -u https://target-anda.com --passive-only
+
+# Scan lengkap (SQLi/XSS/Open Redirect aktif) + laporan JSON
+python3 cyber_scurity_by_gel.py -u https://target-anda.com --authorized -o report.json
